@@ -2,8 +2,8 @@
 
 ## Team Information
 - **Members:**
-  - Jiayun Wang (UCI NetID: jiayunw4)
-  - Shuang Wu (UCI NetID: shuaw18)
+  - Jiayun Wang 
+  - Shuang Wu
 
 ## Project Overview
 This project implements an AI agent to solve the Minesweeper game efficiently. It consists of two versions: a **Minimal AI** and a **Final AI**, each improving upon the previous version in terms of strategy and performance.
